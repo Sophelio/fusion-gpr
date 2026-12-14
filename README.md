@@ -96,7 +96,3 @@ git clone https://github.com/Sophelio/fusion-gpr && cd fusion-gpr
 pip install -e ".[test]"
 pytest
 ```
-
-## License
-
-MIT
