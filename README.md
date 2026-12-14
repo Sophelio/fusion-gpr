@@ -26,12 +26,6 @@ From GitHub, pinned to a release tag:
 pip install "git+https://github.com/Sophelio/fusion-gpr@v0.1.0"
 ```
 
-From PyPI, once it is published there:
-
-```bash
-pip install Fusion_GPR
-```
-
 The import name is `fusion_gpr`. Python 3.10 or later.
 
 ## Quick start
